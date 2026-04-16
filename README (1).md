@@ -11,10 +11,10 @@ Data Analysis.
 
 The notebook walks through:
 
--   Understanding the concept of PCA\
--   Data preprocessing and standardization\
--   Applying PCA using scikit-learn\
--   Visualizing reduced dimensions\
+-   Understanding the concept of PCA
+-   Data preprocessing and standardization
+-   Applying PCA using scikit-learn
+-   Visualizing reduced dimensions
 -   Interpreting explained variance
 
 ------------------------------------------------------------------------
@@ -88,9 +88,9 @@ Principal Component Analysis (PCA) is used to:
 
 ## 🎯 Use Cases
 
--   Data Visualization\
--   Noise Reduction\
--   Feature Extraction\
+-   Data Visualization
+-   Noise Reduction
+-   Feature Extraction
 -   Preprocessing for ML models
 
 ------------------------------------------------------------------------
